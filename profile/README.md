@@ -10,12 +10,12 @@ ROS 2 Jazzy 기반으로 PinkyPro 로봇 2대(D2C7 · E0F3)가 SIFT 병합 지�
 
 ### 동작 흐름
 
- →  →  →  →  → 
+`A/B 구역 순찰` → `라이다·카메라 2차 검증` → `1단계 벽 우선 운반 (온보드 가드 ≤0.045m/s)` → `측면 우회 재정렬` → `2단계 모서리 안착 (DONE)` → `안전 후진 · 순찰 복귀`
 
 *시나리오 개념 모션이며 실제 장비의 치수·궤적·속도와 다릅니다. 이미지를 누르면 실물 자율주행 × 3D 관제 스튜디오 통합 MP4 원본을 볼 수 있습니다.*
 
 ---
 
-**기술 스택**:  ·  ·  ·  ·  · 
+**기술 스택**: `ROS 2 Jazzy` · `Python 3.12` · `RPLidar (sllidar_ros2)` · `RealSense D455f` · `OpenCV SIFT` · `Three.js 3D Digital Twin`
 
-**핵심 저장소**: [](https://github.com/ros2-amr-systems/ros2-amr-systems) · **팀원 (4인)**: 이창환 · 김나은 · 김병용 · 주만기
+**핵심 저장소**: [`ros2-amr-systems/ros2-amr-systems`](https://github.com/ros2-amr-systems/ros2-amr-systems) · **팀원 (4인)**: 이창환 · 김나은 · 김병용 · 주만기
